@@ -1,0 +1,23 @@
+name = "passkey-demo"
+main = "src/index.ts"
+compatibility_date = "2023-12-01"
+
+[vars]
+# Replace with your domain (for local dev, use "localhost")
+RP_ID = "localhost"
+RP_NAME = "Passkey Demo"
+# Replace with your origin (for local dev, use "http://localhost:8787")
+ORIGIN = "http://localhost:8787"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "passkey-demo-db"
+# Replace with your D1 database ID (create with: wrangler d1 create passkey-demo-db)
+database_id = "your-database-id-here"
+
+[observability]
+[observability.logs]
+enabled = false
+head_sampling_rate = 1
+invocation_logs = true
+persist = true
